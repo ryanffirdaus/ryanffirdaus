@@ -1,5 +1,5 @@
-<h1 align="center">Hi 👋, I'm Ryan</h1>
-<h3 align="center">A backend-focused developer</h3>
+<h1 align="center">Hi 👋, I'm Ryan Faatih Firdaus</h1>
+<h3 align="center">Back-end & IoT software engineer in Jakarta, Indonesia</h3>
 
 - 🌱 I’m currently learning **Go (Golang), IoT Architecture, and System Automation**
 
@@ -32,7 +32,7 @@
 </p>
 
 <p>
-  <a href="https://ryanffirdaus.github.io" target="_blank" style="text-decoration:none;">
-    <strong style="margin-left:6px;">Visit My Portfolio</strong>
+  <a href="https://ryanffirdaus.my.id" target="_blank" style="text-decoration:none;">
+    <strong style="margin-left:6px;">Visit my portfolio: ryanffirdaus.my.id</strong>
   </a>
 </p>
